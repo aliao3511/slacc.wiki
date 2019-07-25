@@ -1,5 +1,5 @@
 # NON-JOINS TABLES
-## Users
+## `users`
 | col_name        | data_type | details                              |
 |-----------------|-----------|--------------------------------------|
 | id              | integer   | primary key, null: false             |
@@ -10,7 +10,7 @@
 | created_at      | datetime  | null: false                          |
 | updated_at      | datetime  | null: false                          |
 
-## Messages
+## `messages`
 | col_name        | data_type | details                              |
 |-----------------|-----------|--------------------------------------|
 | id              | integer   | primary key, null: false             |
@@ -23,7 +23,7 @@
 
 * Messages can be posted to either channels or in direct message channels
 
-## Channels
+## `channels`
 
 | col_name        | data_type | details                              |
 |-----------------|-----------|--------------------------------------|
@@ -39,7 +39,7 @@
 * Channels can be public, private, or direct messages
 * is_private null if direct message
 
-## Workspaces
+## `workspaces`
 | col_name        | data_type | details                              |
 |-----------------|-----------|--------------------------------------|
 | id              | integer   | primary key, null: false             |
@@ -49,7 +49,7 @@
 | updated_at      | datetime  | null: false                          |
 
 # JOINS TABLES
-# Channel-Users
+## `channel-users`
 | col_name        | data_type | details                              |
 |-----------------|-----------|--------------------------------------|
 | id              | integer   | primary key, null: false             |
@@ -60,7 +60,7 @@
 
 * Connects users to channels (public, private, DMs)
 
-# Workspace-Users
+# `workspace-users`
 | col_name        | data_type | details                              |
 |-----------------|-----------|--------------------------------------|
 | id              | integer   | primary key, null: false             |
