@@ -1,4 +1,6 @@
-```javascript
-{ entities: 
+```js
+{ entities: {
+    users: {
+    }
 }
 ```
