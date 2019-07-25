@@ -37,7 +37,7 @@
 | updated_at      | datetime  | null: false                          |
 
 * Channels can be public, private, or direct messages
-* is_private null if direct message
+* `is_private` null if direct message
 
 ## `workspaces`
 | col_name        | data_type | details                              |
@@ -60,7 +60,7 @@
 
 * Connects users to channels (public, private, DMs)
 
-# `workspace-users`
+## `workspace-users`
 | col_name        | data_type | details                              |
 |-----------------|-----------|--------------------------------------|
 | id              | integer   | primary key, null: false             |
@@ -69,4 +69,4 @@
 | created_at      | datetime  | null: false                          |
 | updated_at      | datetime  | null: false                          |
 
-* May not be necessary if channels have has_many :users association
+* May not be necessary if channels have `has_many :users` association
