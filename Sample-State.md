@@ -57,6 +57,18 @@
         },
         30: {
             ...
-        }
+        },
+    },
+    ui: {
+        loading: false,
+    },
+    errors: {
+        login: ['invalid username and/or password'],
+        message: ['message body cannot be blank'],
+        channel: ['channel name cannot be blank']
+    },
+    session: {
+        currentUserId: 2019,
+    }
 }
 ```
