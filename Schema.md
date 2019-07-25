@@ -44,7 +44,7 @@
 |-----------------|-----------|--------------------------------------|
 | id              | integer   | primary key, null: false             |
 | name            | string    | null: false, add_index (?)           |
-| admin_id        | integer   | null: false, add_index (?)           |
+| admin_id        | integer   | null: false, add_index               |
 | created_at      | datetime  | null: false                          |
 | updated_at      | datetime  | null: false                          |
 
