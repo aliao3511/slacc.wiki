@@ -21,6 +21,8 @@
 | created_at      | datetime  | null: false                          |
 | updated_at      | datetime  | null: false                          |
 
+* Messages can be posted to either channels or in direct message channels
+
 ## Channels
 
 | col_name        | data_type | details                              |
@@ -28,24 +30,43 @@
 | id              | integer   | primary key, null: false             |
 | name            | string    | null: false, add_index (?)           |
 | owner_id        | integer   | null: false, add_index               |
-| is_private      | boolean   | null: false                          |
-| session_token   | string    | null: false, add_index, unique: true |
+| is_private      | boolean   |                                      |
+| is_dm           | boolean   | null: false                          |
+| workspace_id    | integer   | null: false, add_index               |
 | created_at      | datetime  | null: false                          |
 | updated_at      | datetime  | null: false                          |
 
-## Direct Messages
+* Channels can be public, private, or direct messages
+* is_private null if direct message
+
+## Workspaces
 | col_name        | data_type | details                              |
 |-----------------|-----------|--------------------------------------|
 | id              | integer   | primary key, null: false             |
 | name            | string    | null: false, add_index (?)           |
+| admin_id        | integer   | null: false, add_index (?)           |
 | created_at      | datetime  | null: false                          |
 | updated_at      | datetime  | null: false                          |
 
-## Workspaces
-
-
 # JOINS TABLES
 # Channel-Users
+| col_name        | data_type | details                              |
+|-----------------|-----------|--------------------------------------|
+| id              | integer   | primary key, null: false             |
+| user_id         | integer   | null: false, add_index               |
+| channel_id      | integer   | null: false, add_index               |
+| created_at      | datetime  | null: false                          |
+| updated_at      | datetime  | null: false                          |
+
+* Connects users to channels (public, private, DMs)
 
 # Workspace-Users
+| col_name        | data_type | details                              |
+|-----------------|-----------|--------------------------------------|
+| id              | integer   | primary key, null: false             |
+| user_id         | integer   | null: false, add_index               |
+| channel_id      | integer   | null: false, add_index               |
+| created_at      | datetime  | null: false                          |
+| updated_at      | datetime  | null: false                          |
 
+* May not be necessary if channels have has_many :users association
