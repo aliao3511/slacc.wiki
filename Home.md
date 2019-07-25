@@ -1,5 +1,4 @@
 Welcome to the slacc wiki!
 
 [MVP List](https://github.com/aliao3511/slacc/wiki/MVP-List)
-
 [Schema](https://github.com/aliao3511/slacc/wiki/Schema)
