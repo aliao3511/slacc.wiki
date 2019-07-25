@@ -5,6 +5,8 @@
             id: 11,
             username: "Bojack Horseman",
             avatar_url: "horse/man.png"
+            message_ids: [13, 16],
+            channel_ids: [14]
         },
         20: {
             ...
@@ -41,6 +43,20 @@
         16: {
             ...
         },
-    }
+    },
+    workspaces: {
+        20: {
+            id: 20,
+            name: "general hot takes",
+            channel_ids: [14, 15]
+        },
+        24: {
+            id: 24,
+            name: "real housecats of harlem",
+            channel_ids: [12, 43, 45]
+        },
+        30: {
+            ...
+        }
 }
 ```
