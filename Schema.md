@@ -1,4 +1,4 @@
-# NON-JOINS TABLES
+# non-joins tables
 ## `users`
 | col_name        | data_type | details                              |
 |-----------------|-----------|--------------------------------------|
@@ -48,7 +48,7 @@
 | created_at      | datetime  | null: false                          |
 | updated_at      | datetime  | null: false                          |
 
-# JOINS TABLES
+# joins tables
 ## `channel-users`
 | col_name        | data_type | details                              |
 |-----------------|-----------|--------------------------------------|
