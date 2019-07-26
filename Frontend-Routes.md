@@ -1,7 +1,6 @@
 # HTML
 
-***
 
 # API Endpoints
 
-***
+
