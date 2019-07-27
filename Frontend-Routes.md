@@ -1,14 +1,18 @@
 
+* `/` : splash page
 * `Root`
     * `App`
-        * `/sign_up` if signed out
-        * `/sign_in` if signed out
-        * `/workspace/:id` : `Workspace`
-            * `/workspace/:id/channel/:id` : `Channel`
+        * `Nav Bar`
+            * `/sign_up` : `SessionForm` (if signed out)
+            * `/sign_in` : `SessionForm` (if signed out)
+            * logout button
+        * `Side Bar`
+            * `Channel Links`
+            * `Direct Messages Links`
+        * `Main`
+            * `/workspace/:id` : `Workspace` 
+                * `/workspace/:id/channel/:id` : `Channel`
+                    * `/messages/:id` : `Messages`
+            * `/workspace/:id/channel/:id` : `Direct Messages` (also channel)
                 * `/messages/:id` : `Messages`
-            * ``/workspace/:id/channel/:id` : `Direct Messages` (also channel)
-                * `/messages/:id` : `Messages`
-* `/` : splash page
-* `/sign_up` : `SessionForm`
-* `/sign_in` : `SessionForm`
-* 
+            * `MessageForm`
